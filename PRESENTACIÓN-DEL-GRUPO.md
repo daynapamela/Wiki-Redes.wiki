@@ -68,5 +68,4 @@ Vamos a enlazar las palabras "pincha aquí" con algunos destinos remotos.<BR>
  <td>Segunda</td>
  <td>Fila</td>
 </pre>
-</tr>
 </table>
