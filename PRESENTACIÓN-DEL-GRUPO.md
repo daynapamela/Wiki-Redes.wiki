@@ -57,3 +57,16 @@ Vamos a enlazar las palabras "pincha aquí" con algunos destinos remotos.<BR>
     <td>$680</td>
   </tr>
 </table> 
+
+
+<h4>Con frame="void":</h4>
+<table frame="void">
+<tr>
+<td>Primera</td>
+ <td>Fila</td>
+ <tr>
+ <td>Segunda</td>
+ <td>Fila</td>
+</pre>
+</tr>
+</table>
