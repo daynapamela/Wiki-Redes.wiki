@@ -1,4 +1,4 @@
 <body>
-  <p style="color:rgb(255,0,0);">Red paragraph text</p>
+  <p style="color:hsl(0,100%,50%);">Red paragraph text</p>
 </body>
 
