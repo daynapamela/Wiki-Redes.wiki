@@ -15,3 +15,27 @@ Vamos a enlazar las palabras "pincha aquí" con algunos destinos remotos.<BR>
 <A HREF="mailto:airibar@fil.deusto.es">pincha aquí</a><BR>
 </BODY>
 </HTML>
+
+<table>
+  <tr>
+    <th rowspan="2">Nombre</th>
+    <th colspan="3">Asistencia</th>
+  </tr>
+  <tr>
+    <th>05/11/18</th>
+    <th>06/11/18</th>
+    <th>07/11/18</th>
+  </tr>
+  <tr>
+    <td>Carmen Sol</td>
+    <td>X</td>
+    <td>-</td>
+    <td>X</td>    
+  </tr>
+  <tr>
+    <td>Antonio Diaz</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>    
+  </tr>
+</table>
