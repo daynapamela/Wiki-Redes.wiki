@@ -69,3 +69,17 @@ Vamos a enlazar las palabras "pincha aquí" con algunos destinos remotos.<BR>
  <td>Fila</td>
 </pre>
 </table>
+
+<h4>Esta tabla no tiene bordes:</h4>
+<table>
+<tr>
+<td>100</td>
+<td>200</td>
+<td>300</td>
+</tr>
+<tr>
+<td>400</td>
+<td>500</td>
+<td>600</td>
+</tr>
+</table>
