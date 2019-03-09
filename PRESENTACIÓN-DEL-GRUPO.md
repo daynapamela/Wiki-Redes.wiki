@@ -23,3 +23,25 @@ Vamos a enlazar las palabras "pincha aquí" con algunos destinos remotos.<BR>
 	<TR>	<TD>Item 4</TD> <TD>Item 5</TD> 
 	</TR>
 </TABLE>
+
+<table style=”border: hidden”>
+
+<tbody style=”border: hidden”>
+
+<tr style=”border: hidden”>
+
+<td style=”border: hidden”>1a</td>
+
+<td style=”border: hidden”>2a</td>
+
+</tr>
+
+<tr style=”border: hidden”>1b</td>
+
+<td style=”border: hidden”>2b</td>
+
+<td style=”border: hidden”>
+
+</tbody>
+
+</table>
