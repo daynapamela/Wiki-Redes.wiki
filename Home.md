@@ -1,11 +1,3 @@
-<!DOCTYPE html>
-<html>
-<head>
-<style>
-body {
-        color:
-}
-</style>
-</head>
+<a href="xyz">mycompanyname.com</a>
 
 
