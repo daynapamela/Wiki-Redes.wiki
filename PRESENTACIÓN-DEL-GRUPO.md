@@ -39,3 +39,21 @@ Vamos a enlazar las palabras "pincha aquí" con algunos destinos remotos.<BR>
     <td>X</td>    
   </tr>
 </table>
+
+<table>
+  <tr>
+    <th>Factura</th>
+    <th>Cliente</th>
+    <th>Monto</th>
+  </tr>
+  <tr>
+    <td>F0103048</td>
+    <td>Inversiones LTD</td>
+    <td>$450</td>
+  </tr>
+  <tr>
+    <td>F0103049</td>
+    <td>Sol Andes</td>
+    <td>$680</td>
+  </tr>
+</table> 
