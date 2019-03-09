@@ -16,70 +16,9 @@ Vamos a enlazar las palabras "pincha aquí" con algunos destinos remotos.<BR>
 </BODY>
 </HTML>
 
-<table>
-  <tr>
-    <th rowspan="2">Nombre</th>
-    <th colspan="3">Asistencia</th>
-  </tr>
-  <tr>
-    <th>05/11/18</th>
-    <th>06/11/18</th>
-    <th>07/11/18</th>
-  </tr>
-  <tr>
-    <td>Carmen Sol</td>
-    <td>X</td>
-    <td>-</td>
-    <td>X</td>    
-  </tr>
-  <tr>
-    <td>Antonio Diaz</td>
-    <td>X</td>
-    <td>X</td>
-    <td>X</td>    
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <th>Factura</th>
-    <th>Cliente</th>
-    <th>Monto</th>
-  </tr>
-  <tr>
-    <td>F0103048</td>
-    <td>Inversiones LTD</td>
-    <td>$450</td>
-  </tr>
-  <tr>
-    <td>F0103049</td>
-    <td>Sol Andes</td>
-    <td>$680</td>
-  </tr>
-</table> 
-
-
-<h4>Con frame="void":</h4>
-<table frame="void">
-<tr>
-<td>Primera</td>
- <td>Fila</td>
- <tr>
- <td>Segunda</td>
- <td>Fila</td>
-</pre>
-</table>
-
-<h4>Esta tabla no tiene bordes:</h4>
-<table>
-<tr>
-<td>100</td>
-<td>200</td>
-<td>300</td>
-</tr>
-<tr>
-<td>400</td>
-<td>500</td>
-<td>600</td>
-</tr>
-</table>
+<TABLE>
+	<TR>	<TD>Item 1</TD> <TD ROWSPAN=2>Item 2</TD> <TD>Item 3</TD> 
+	</TR>
+	<TR>	<TD>Item 4</TD> <TD>Item 5</TD> 
+	</TR>
+</TABLE>
