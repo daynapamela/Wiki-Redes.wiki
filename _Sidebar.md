@@ -11,3 +11,5 @@
 [6. Posibles usos](https://github.com/daynapamela/Wiki-Redes/wiki/Posibles-usos)
 
 [7. Ejemplos Packet Tracer](https://github.com/daynapamela/Wiki-Redes/wiki/Ejemplos-Packet-Tracer)
+
+[8. Referencias](https://github.com/daynapamela/Wiki-Redes/wiki/Referencias)
