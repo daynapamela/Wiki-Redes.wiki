@@ -1,1 +1,1 @@
-Welcome to the Wiki-Redes wiki!
+Bienvenidos a la Wiki
