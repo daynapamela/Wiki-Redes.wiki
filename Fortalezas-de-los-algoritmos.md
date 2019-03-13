@@ -22,3 +22,18 @@ El protocolo OSPF llegó a solucionar algunos de los problemas presentados con e
 * Mejoramiento en la convergencia y balanceo de carga.
 
 * Autenticación de ruteo por medio de varios métodos de autenticación de contraseñas.
+
+***
+
+## Algoritmo utilizado por el EIGRP
+
+El EIGRP utiliza el algoritmo DUAL para evitar los loops de enrutamiento.
+El algoritmo utilizado es el Actualización Difusa (DUAL) ,  usado para obtener la loop-libertad en cada instante en un cómputo de la ruta y así calcular la trayectoria más corta hacia un destino dentro de una red.  Esto les permite a todos los routers involucrados en una topología cambiar para sincronizarse al mismo tiempo. Los routers que no se ven afectados por los cambios de topología no se incluyen en el recálculo. El tiempo de convergencia con DUAL compite con el de cualquier otro protocolo de ruteo existente.
+
+EIGRP utiliza el algoritmo de actualización por difusión (DUAL) para brindar la ruta más óptima sin bucles y las mejores rutas de respaldo sin bucles.
+
+Para comprender el algoritmo DUAL es necesario conocer los siguientes términos
+
+1. Sucesor y distancia factible(FD): Un sucesor es un router vecino utilizado para reenviar paquetes y la distancia factible es la ruta más barata hacia la red de destino.
+
+La siguiente figura muestra la topología EIGRP DUAL.
