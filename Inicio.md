@@ -1,6 +1,6 @@
 <TABLE>
  <TR> <TD><img src="http://i66.tinypic.com/72x8c6.png"></a></TD> <TD><img src="http://i63.tinypic.com/11sp5om.png"></a></TD><TD><img src="http://i66.tinypic.com/a2xft2.png"></a></TD>  
  </TR>
- <TR> <TD><img src="http://i64.tinypic.com/2yv72v5.png"></a></TD> <TD><img src="http://i65.tinypic.com/219x7hs.jpg"></a></TD><TD><img src="http://i65.tinypic.com/219x7hs.jpg"></a></TD>  
+ <TR> <TD><img src="http://i64.tinypic.com/2yv72v5.png"></a></TD> <TD><img src="http://i65.tinypic.com/2rx87fb.png"></a></TD><TD><img src="http://i65.tinypic.com/219x7hs.jpg"></a></TD>  
  </TR>
 </TABLE>
