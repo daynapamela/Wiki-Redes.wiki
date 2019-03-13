@@ -37,3 +37,13 @@ Para comprender el algoritmo DUAL es necesario conocer los siguientes términos
 1. Sucesor y distancia factible(FD): Un sucesor es un router vecino utilizado para reenviar paquetes y la distancia factible es la ruta más barata hacia la red de destino.
 
 La siguiente figura muestra la topología EIGRP DUAL.
+
+<div align="center"><img src="http://i64.tinypic.com/wi97pe.png"></a>
+<div align="left">
+
+Con el comando **show ip route** obtenemos la información de la distancia factible y el sucesor. Ver la siguiente figura.
+
+<div align="center"><img src="http://i63.tinypic.com/15d6sgg.png"></a>
+<div align="left">
+
+
