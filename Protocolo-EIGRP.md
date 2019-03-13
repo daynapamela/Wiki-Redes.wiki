@@ -2,6 +2,8 @@ Desarrollado en 1985 para solucionar el conteo de saltos limitado de RIPV1. IGRP
 
 El protocolo de enrutamiento EIGRP pertenece a la clase de protocolos internos utilizados para enrutar información dentro de redes bajo una misma administración.
 
+***
+
 Es un protocolo de enrutamiento de vector de distancia optimizado combinado con el algoritmo de estado de enlace.
 ### Entre sus características tenemos:
 * Permite a la RAM de los routers mantener la información de la ruta y topología.
@@ -23,6 +25,8 @@ Es un protocolo de enrutamiento de vector de distancia optimizado combinado con 
 * Protocolo de transporte confiable.
 * Máquina de estados finitos DUAL.
 * Módulos dependientes del protocolo.
+
+***
 
 ### Algunas de las ventajas de EIGRP son:
 * Uso muy bajo de recursos de red durante el funcionamiento normal. Solamente los paquetes hello se transmiten en una red estable.
