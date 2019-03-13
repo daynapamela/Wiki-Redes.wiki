@@ -16,6 +16,9 @@ El algoritmo Dijkstra calcula la trayectoria más corta hacia todos los destinos
 <div align="left">
 El protocolo OSPF llegó a solucionar algunos de los problemas presentados con el protocolo RIP. Algunos de los problemas solucionados y fortalezas son:
 * En OSPF no hay limitación con el conteo de saltos.
+
 * Mejora en la utilización de máscaras de subred con longitud variable (VLSM) para la la asignación de una dirección IP.
+
 * Mejoramiento en la convergencia y balanceo de carga.
+
 * Autenticación de ruteo por medio de varios métodos de autenticación de contraseñas.
