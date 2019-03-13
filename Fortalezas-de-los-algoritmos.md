@@ -51,4 +51,7 @@ Cuando hay un cambio en la topología, el DUAL puede converger inmediatamente de
 
 Para que una ruta alternativa pueda ser un sucesor factible debe cumplir la condición de factibilidad. La condición de factibilidad se cumple cuando la distancia notificada (RD) desde un vecino hasta una red es menor que la distancia factible desde el router local hasta la red de destino. La distancia notificada es la métrica que un router informa a un vecino sobre su propio costo hacia esa red.
 
+<div align="center"><img src="http://i63.tinypic.com/oansbq.png"></a>
+<div align="left">
+
 
