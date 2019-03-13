@@ -34,7 +34,7 @@ EIGRP utiliza el algoritmo de actualización por difusión (DUAL) para brindar l
 
 Para comprender el algoritmo DUAL es necesario conocer los siguientes términos
 
-1. Sucesor y distancia factible(FD): Un sucesor es un router vecino utilizado para reenviar paquetes y la distancia factible es la ruta más barata hacia la red de destino.
+**1. Sucesor y distancia factible(FD):** Un sucesor es un router vecino utilizado para reenviar paquetes y la distancia factible es la ruta más barata hacia la red de destino.
 
 La siguiente figura muestra la topología EIGRP DUAL.
 
@@ -45,5 +45,10 @@ Con el comando **show ip route** obtenemos la información de la distancia facti
 
 <div align="center"><img src="http://i63.tinypic.com/15d6sgg.png"></a>
 <div align="left">
+
+**2. Sucesores factibles (FS), condición de factibilidad y distancia notificada:**
+Cuando hay un cambio en la topología, el DUAL puede converger inmediatamente debido a que puede usar rutas de respaldo a otras redes sin tener que calcular otra vez el DUAL, a las rutas de respaldo se les llama sucesores factibles y estas tampoco tienen bucles.
+
+Para que una ruta alternativa pueda ser un sucesor factible debe cumplir la condición de factibilidad. La condición de factibilidad se cumple cuando la distancia notificada (RD) desde un vecino hasta una red es menor que la distancia factible desde el router local hasta la red de destino. La distancia notificada es la métrica que un router informa a un vecino sobre su propio costo hacia esa red.
 
 
