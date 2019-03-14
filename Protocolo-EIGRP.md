@@ -1,3 +1,4 @@
+<div align="justify">
 Desarrollado en 1985 para solucionar el conteo de saltos limitado de RIPV1. IGRP es patentado por CISCO y fue desarrollado para sustituir el protocolo RIP. CISCO ya no soporta este protocolo por lo tanto se desarrolló su versión mejorada, el EIGRP.
 
 El protocolo de enrutamiento EIGRP pertenece a la clase de protocolos internos utilizados para enrutar información dentro de redes bajo una misma administración.
