@@ -4,7 +4,7 @@ El protocolo Open Shortest Path First (OSPF) es un Internal Gateway Protocol (IG
 
 ### Algunas de las características de OSPF son:
 * Sin clase: protocolo sin clase, admite VLSM y CIDR.
-*Eficaz: Usa el algoritmo SPF para seleccionar la mejor ruta.
+* Eficaz: Usa el algoritmo SPF para seleccionar la mejor ruta.
 * Convergencia rápida: distribuye de manera muy rápida las modificaciones que se realizan en la red.
 * Escalable.
 * Seguro.
