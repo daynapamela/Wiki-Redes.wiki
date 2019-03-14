@@ -15,7 +15,7 @@ El algoritmo Dijkstra calcula la trayectoria más corta hacia todos los destinos
 5. Cuando ocurre un cambio en la red, se comunica por medio de los paquetes link-state, hecho esto el algoritmo Dijkstra se recalcula y encuentra la trayectoria más corta.
 
 <div align="center"><img src="http://i66.tinypic.com/aka7ua.png"></a>
-<div align="left">
+<div align="justify">
 El protocolo OSPF llegó a solucionar algunos de los problemas presentados con el protocolo RIP. Algunos de los problemas solucionados y fortalezas son:
 * En OSPF no hay limitación con el conteo de saltos.
 
@@ -41,12 +41,12 @@ Para comprender el algoritmo DUAL es necesario conocer los siguientes términos
 La siguiente figura muestra la topología EIGRP DUAL.
 
 <div align="center"><img src="http://i64.tinypic.com/wi97pe.png"></a>
-<div align="left">
+<div align="justify">
 
 Con el comando **show ip route** obtenemos la información de la distancia factible y el sucesor. Ver la siguiente figura.
 
 <div align="center"><img src="http://i63.tinypic.com/15d6sgg.png"></a>
-<div align="left">
+<div align="justify">
 
 **2. Sucesores factibles (FS), condición de factibilidad y distancia notificada:**
 Cuando hay un cambio en la topología, el DUAL puede converger inmediatamente debido a que puede usar rutas de respaldo a otras redes sin tener que calcular otra vez el DUAL, a las rutas de respaldo se les llama sucesores factibles y estas tampoco tienen bucles.
@@ -54,6 +54,6 @@ Cuando hay un cambio en la topología, el DUAL puede converger inmediatamente de
 Para que una ruta alternativa pueda ser un sucesor factible debe cumplir la condición de factibilidad. La condición de factibilidad se cumple cuando la distancia notificada (RD) desde un vecino hasta una red es menor que la distancia factible desde el router local hasta la red de destino. La distancia notificada es la métrica que un router informa a un vecino sobre su propio costo hacia esa red.
 
 <div align="center"><img src="http://i63.tinypic.com/oansbq.png"></a>
-<div align="left">
+
 
 
