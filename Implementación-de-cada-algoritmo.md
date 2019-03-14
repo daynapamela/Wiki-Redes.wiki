@@ -3,7 +3,7 @@ El diagrama de red que se muestra a continuación ilustra el modo en que DUAL co
 
 <div align="center">
 
-<a href="http://es.tinypic.com?ref=2emliyq" target="_blank"><img src="http://i67.tinypic.com/2emliyq.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<img src="http://i67.tinypic.com/2emliyq.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 <div align="justify">
 Si se produce un error en el link entre A y B, B envía una consulta informando a sus vecinos que ha perdido su sucesor factible. D recibe la interrogación y la determina si tiene algunos otros sucesores factibles. Si esto no sucede, se tiene que iniciar un cálculo de ruta e ingresar el estado activo. Sin embargo, en este caso, C es un sucesor posible porque su costo (2) es menor que el costo actual de D (3) al destino N. D puede cambiar a C como su sucesor. Tenga en cuenta que A y C no participaron porque no fueron afectadas por el cambio.
