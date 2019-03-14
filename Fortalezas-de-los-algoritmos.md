@@ -1,3 +1,4 @@
+<div align="justify">
 ## Algoritmo utilizado por el OSPF
 Algoritmo de trayectoria más corta primero( shorted path first algorithm) es el algoritmo utilizado por el OSPF. 
 
