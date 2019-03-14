@@ -1,4 +1,5 @@
 <div align="justify">
+
 * ALINEACION DE IMAGENES CON HTML - CURSOS TUTORIALES MANUALES Hosting. (2016). Recuperado de: http://www.superhosting.cl/manuales/alineacion-de-imagenes-con-html.html
 
 * Cómo enlazar una imagen a un enlace en HTML » Regardis. (2015). Recuperado de: http://regardis.com/como-enlazar-una-imagen-un-enlace-en-html/
