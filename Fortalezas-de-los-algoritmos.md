@@ -1,6 +1,7 @@
 <div align="justify">
+
 ## Algoritmo utilizado por el OSPF
-Algoritmo de trayectoria más corta primero( shorted path first algorithm) es el algoritmo utilizado por el OSPF. 
+Algoritmo de trayectoria más corta primero (shorted path first algorithm) es el algoritmo utilizado por el OSPF. 
 
 El algoritmo Dijkstra calcula la trayectoria más corta hacia todos los destinos conocidos. Algunos de los paso del algoritmo son:
 1. En la inicialización o debido a un cambio en la información de routing, el router genera un anuncio link-state. Este anuncio representa la colección de todos los link-states en ese router.
