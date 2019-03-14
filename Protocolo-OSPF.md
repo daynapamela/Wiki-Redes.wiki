@@ -1,3 +1,4 @@
+<div align="center">
 El protocolo Open Shortest Path First (OSPF) es un Internal Gateway Protocol (IGP), se usa para enviar la información de ruteo dentro de un único sistema autónomo y está basado en la tecnología de estado de link o de enlace.
 
 ***
