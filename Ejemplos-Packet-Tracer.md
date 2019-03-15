@@ -9,10 +9,9 @@ A continuación se presenta un ejemplo del protocolo OSPF desarrollado en Packet
 [![](http://img.youtube.com/vi/lw-IekHi9eY/0.jpg)](http://www.youtube.com/watch?v=lw-IekHi9eY "")
 
 ***
+<div align="justify">
 
 ## Protocol EIGRP
-
-<div align="justify">
 
 A continuación se presenta un ejemplo del protocolo EIGRP desarrollado en Packet Tracer, el video explica paso a paso como realizarlo:
 
